@@ -1,0 +1,89 @@
+/* Transactions Page */
+.transactions-page {
+  min-height: calc(100vh - 70px);
+  padding: 36px 0 60px;
+}
+
+.transactions-page .page-header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #f1f5f9, #a5b4fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sort-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.sort-section label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.sort-select {
+  padding: 8px 14px;
+  background: rgba(26, 26, 62, 0.8);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 8px;
+  color: #f1f5f9;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.25s ease;
+  min-width: 160px;
+}
+
+.sort-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.12);
+}
+
+.sort-select option {
+  background: #1a1a3e;
+  color: #f1f5f9;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+
+.transactions-summary {
+  padding: 14px 18px;
+  background: rgba(26, 26, 62, 0.5);
+  border: 1px solid rgba(99, 102, 241, 0.1);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.summary-item {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.summary-item strong {
+  color: #a5b4fc;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .transactions-page { padding: 24px 0 40px; }
+  .transactions-page .page-header h1 { font-size: 1.5rem; }
+  .sort-section { flex-wrap: wrap; }
+  .sort-select { min-width: 0; width: 100%; }
+}

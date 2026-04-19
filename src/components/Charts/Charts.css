@@ -1,0 +1,45 @@
+/* Charts - Shared dark styles */
+.chart-container {
+  background: rgba(26, 26, 62, 0.8);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 16px;
+  padding: 24px;
+  backdrop-filter: blur(10px);
+  height: 100%;
+}
+
+.chart-container h3 {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+}
+
+.empty-chart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+  color: #64748b;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Override recharts text colors */
+.recharts-cartesian-axis-tick-value { fill: #64748b !important; font-size: 12px; }
+.recharts-legend-item-text { color: #94a3b8 !important; }
+.recharts-label { fill: #94a3b8 !important; }
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: rgba(26, 26, 62, 0.98) !important;
+  border: 1px solid rgba(99,102,241,0.3) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5) !important;
+}
+.recharts-default-tooltip .recharts-tooltip-label { color: #94a3b8 !important; }
+.recharts-default-tooltip .recharts-tooltip-item { color: #f1f5f9 !important; }
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: rgba(99,102,241,0.08) !important;
+}
